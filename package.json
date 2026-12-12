@@ -1,0 +1,25 @@
+{
+  "name": "mlbbhub",
+  "version": "1.0.0",
+  "description": "Portal Mobile Legends: Bang Bang di terminal — hero, build, counter, item, emblem, spell, patch, lore, media, dan esports.",
+  "main": "mlbbhub.js",
+  "bin": {
+    "mlbbhub": "mlbbhub.js"
+  },
+  "scripts": {
+    "start": "node mlbbhub.js",
+    "demo": "node mlbbhub.js --demo home"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mobile-legends",
+    "mlbb",
+    "terminal",
+    "tui",
+    "esports"
+  ],
+  "license": "MIT",
+  "private": true
+}
